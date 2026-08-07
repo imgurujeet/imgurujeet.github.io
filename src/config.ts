@@ -32,7 +32,6 @@ export const siteConfig: SiteConfig = {
 	favicon: [
 		{
 			src: '/favicon.svg',
-			type: 'image/svg+xml',
 		}
 	],
 };
