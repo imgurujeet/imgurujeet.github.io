@@ -1,23 +1,9 @@
-# About
+# Hi, I'm Gurujeet.
 
-I’m a Kotlin & Kotlin/Compose Multiplatform developer from India.
+I'm an **Android** and **Compose Multiplatform** developer from India.
 
-I enjoy building clean, useful apps and learning by actually working on real ideas. I’m currently pursuing B.Tech in Computer Science and Engineering.
+I love building products and exploring new technologies. I enjoy solving real problems and turning ideas into something useful. I'm currently pursuing a B.Tech in Computer Science and Engineering.
 
-Most of my work is around Android and cross-platform development, where I focus on keeping things simple, practical, and well-designed.
+Beyond building, I'm always exploring business ideas and what makes a great product. I'm naturally curious about people and the **why** behind the choices they make.
 
-Outside of tech, I like reading and spending time exploring new ideas.
-
-If you made it this far, I’d love to know you — feel free to connect or just ping me anywhere on my socials.
-
-## My Projects
-
-### Apps
-
-::github{repo="imgurujeet/Hold-on"}
-::github{repo="imgurujeet/TodoList"}
-::github{repo="imgurujeet/match-maker-app"}
-::github{repo="imgurujeet/SoSCall"}
-::github{repo="imgurujeet/DailyQuote"}
-
-I’ve also contributed to major open-source projects like **[Kiwix](https://github.com/imgurujeet/kiwix-android)** (offline content reader) and **[Oppia](https://github.com/imgurujeet/oppia-android)** (global education platform).
+When I'm not building or learning, you'll probably find me reading a book or watching a good movie.

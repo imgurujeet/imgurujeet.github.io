@@ -98,7 +98,11 @@ const jsonLd = {
             <!-- always show cover as long as it has one -->
 
             {entry.data.image &&
-                <ImageWrapper id="post-cover" src={entry.data.image} basePath={path.join("content/posts/", getDir(entry.id))} class="mb-8 rounded-xl banner-container onload-animation"/>
+                <div class="mb-6 flex justify-center onload-animation">
+                    <div class="w-24 h-24 rounded-2xl overflow-hidden shadow-sm border border-black/5 dark:border-white/10 bg-neutral-100 dark:bg-neutral-800/60 p-2 flex items-center justify-center">
+                        <ImageWrapper id="post-cover" src={entry.data.image} basePath={path.join("content/posts/", getDir(entry.id))} class="w-full h-full object-contain" />
+                    </div>
+                </div>
             }
 
 
